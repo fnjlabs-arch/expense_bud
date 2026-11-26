@@ -85,6 +85,9 @@ class _SettingsPageState extends State<SettingsPage> {
                 'Privacy Policy',
                 onTap: () => AppStrings.kPrivacyPolicyUrl.launchAsUrl(),
               ),
+              DefaultSettingItem(
+                AppStrings.kPoweredBy,
+              ),
             ]),
             const Gap(50)
           ],

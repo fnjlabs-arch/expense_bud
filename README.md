@@ -2,9 +2,7 @@
 
 A comprehensive finance tracking app to help you manage both income and expenses, staying on top of your financial goals 🚀
 
-<a href="https://play.google.com/store/apps/details?id=app.expensebud">
-<img width="170px" alt="Playstore Link" src="screenshots/appstore.png"/>
-<a/>
+*Powered by SadSha.*
 
 This app was built with clean architecture and MVVM pattern
 
@@ -47,7 +45,7 @@ This separation ensures the app is maintainable and testable while allowing for 
 Clone the project
 
 ```bash
-  git clone https://github.com/Iamstanlee/expense_bud.git
+  git clone https://github.com/fnjlabs-arch/expense_bud.git
 ```
 
 Go to the project directory

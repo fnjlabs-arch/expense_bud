@@ -2,8 +2,9 @@ import 'package:flutter/material.dart';
 
 class AppStrings {
   static const kTitle = 'Expense Bud';
+  static const kPoweredBy = 'Powered by SadSha';
   static const kPrivacyPolicyUrl =
-      "https://github.com/Iamstanlee/expense_bud/wiki/Privacy-Policy";
+      "https://github.com/fnjlabs-arch/expense_bud/wiki/Privacy-Policy";
   static const kFeedbackUrl =
       "mailto:work@beanslabs.com?subject=Expense%20Bud%20Feedback";
 }
